@@ -17,3 +17,4 @@ preview.png
 CLAUDE.local.md
 .agents/
 .codex/
+thirdparty/onnxruntime/lib/libonnxruntime_providers_cuda.so
