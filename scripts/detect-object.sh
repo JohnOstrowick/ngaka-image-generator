@@ -25,8 +25,9 @@ export LD_LIBRARY_PATH="$ONNX_LIB:$LD_LIBRARY_PATH"
 
 cd "$DINO"
 
+echo "$MODEL | $SOURCE_IMAGE | $TARGET"
 ./grounding-dino \
 	"$MODEL" \
 	"$SOURCE_IMAGE" \
-	"$TARGET ." \
+	"$TARGET" \
 	"$OUTFILE"

@@ -18,6 +18,6 @@ fi
 	--mode img_gen \
 	--init-img "$IMAGE" \
 	--mask "$MASK" \
-	-m "$ROOT/models/sd-v1-5-tiny.safetensors" \
+	-m "$ROOT/models/sd-v1-5-inpainting.ckpt" \
 	-p "$PROMPT" \
 	-o "$OUT"
