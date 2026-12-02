@@ -1,6 +1,6 @@
 #!/bin/bash
 
-wget -c https://huggingface.co/rectlabel/segment-anything-onnx-models/resolve/main/sam2.1_tiny.zip
+#wget -c https://huggingface.co/rectlabel/segment-anything-onnx-models/resolve/main/sam2.1_tiny.zip
 
 sudo apt install libopencv-dev
 sudo apt install libgflags-dev
