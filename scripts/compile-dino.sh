@@ -1,5 +1,9 @@
 #!/bin/bash
 
+mkdir -p models/grounding-dino && wget -c -P models/grounding-dino https://huggingface.co/onnx-community/grounding-dino-tiny-ONNX/resolve/main/onnx/model.onnx
+
+sudo apt install libopencv-dev
+
 set -e
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

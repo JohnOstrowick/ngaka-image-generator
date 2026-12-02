@@ -70,7 +70,7 @@ int main(int argc, char** argv) {
    //           << " x y w h output.png\n";
     //return 1;
 //}
-if (argc < 6) {
+if (argc < 2) { // was 5
     std::cout << "Usage: "
               << argv[0]
               << " image.jpg json.txt output.png\n";
@@ -85,7 +85,8 @@ if (argc < 6) {
 );
 */
 int x, y, w, h;
-std::ifstream json(argv[5]);
+//std::ifstream json(argv[5]);
+std::ifstream json(argv[1]);
 std::string s((std::istreambuf_iterator<char>(json)), std::istreambuf_iterator<char>());
 sscanf(s.c_str(), "[{\"topleftx\":%d,\"toplefty\":%d,\"bottomrightx\":%d,\"bottomrighty\":%d}]",
        &x, &y, &w, &h);
